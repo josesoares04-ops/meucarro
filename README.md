@@ -1,1 +1,9 @@
 # meucarro
+valor = valor*12 + ord(letra)
+senha = "marcelo123!@"
+senha = "Ma"
+senha = "Marcelo-criptografia-hash-cifras-bilhete-colab-gemini"
+valor %= 2**32
+print(bin(valor))
+print(hex(valor))
+print(f"{valor:08x}")
